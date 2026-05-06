@@ -1,0 +1,21 @@
+{
+  "core_live_demo": [
+    "BRCA1 and BRCA2 gene mutations increase the risk of breast cancer.",
+    "Tumor necrosis factor alpha regulates inflammatory responses.",
+    "T cells coordinate the immune response during infection.",
+    "Erythropoietin stimulates red blood cell production in bone marrow.",
+    "The KRAS mutation is common in colorectal cancer."
+  ],
+  "backup_demo": [
+    "VEGF promotes the formation of blood vessels in tumors.",
+    "Rituximab is used to treat B cell non Hodgkin lymphoma.",
+    "BRAF V600E is frequently observed in melanoma.",
+    "MicroRNAs regulate gene expression in several diseases.",
+    "The p53 protein acts as a tumor suppressor."
+  ],
+  "stress_test": [
+    "This sentence contains no biomedical named entity at all.",
+    "NF kappa B and interleukin 6 were measured in cultured macrophages.",
+    "HER2 positive breast cancer may respond to trastuzumab therapy."
+  ]
+}

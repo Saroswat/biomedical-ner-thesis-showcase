@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the thesis and repository snapshot."
+title: "Biomedical NER Thesis Showcase"
+type: software
+version: 1.0.0
+date-released: 2026-05-06
+authors:
+  - family-names: Roy
+    given-names: Saroswat
+abstract: >-
+  Repository package for a master's thesis on biomedical named entity recognition
+  using transformer models, with supporting notebooks, extracted results, and a
+  local presentation website for safe human-AI demo workflows.
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Roy
+      given-names: Saroswat
+  title: "Fine-tuning and Leveraging Large Language Models for Named Entity Recognition on Biomedical Text: A Safe Human-AI Collaboration Approach"
+  institution: "Queen Mary University of London"
+  year: 2024
+keywords:
+  - biomedical named entity recognition
+  - transformers
+  - BioBERT
+  - RoBERTa
+  - SciBERT
+  - JNLPBA

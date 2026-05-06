@@ -1,0 +1,28 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local demo runtime
+demo/.venv/
+demo/.tmp/
+demo/__pycache__/
+demo/.server.log
+demo/.server.err.log
+demo/.server_pid
+
+# Downloaded model checkpoints
+demo/checkpoints/*
+!demo/checkpoints/.gitkeep
+!demo/checkpoints/README.md
+
+# User-local environment files
+.env
+.env.*
