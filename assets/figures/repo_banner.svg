@@ -1,0 +1,37 @@
+<svg width="1600" height="620" viewBox="0 0 1600 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Biomedical NER Thesis Showcase</title>
+  <desc id="desc">Repository banner for a master's thesis on biomedical named entity recognition using transformer models and a safe human-AI collaboration workflow.</desc>
+  <rect width="1600" height="620" fill="#F7F1E4"/>
+  <rect x="32" y="32" width="1536" height="556" rx="30" fill="#FFFDF8" stroke="#D9CFBB" stroke-width="2"/>
+  <circle cx="1320" cy="142" r="210" fill="#E0F1EE"/>
+  <circle cx="1480" cy="118" r="110" fill="#F2D8DE"/>
+  <circle cx="1220" cy="500" r="170" fill="#F7E7D6"/>
+  <rect x="84" y="82" width="360" height="38" rx="19" fill="#E6F4F2"/>
+  <text x="108" y="107" fill="#0F6C67" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="20" font-weight="700" letter-spacing="2">MASTER'S THESIS REPOSITORY</text>
+  <text x="84" y="194" fill="#1C2423" font-family="Palatino Linotype, Book Antiqua, Palatino, serif" font-size="64" font-weight="700">Biomedical NER</text>
+  <text x="84" y="264" fill="#1C2423" font-family="Palatino Linotype, Book Antiqua, Palatino, serif" font-size="64" font-weight="700">Thesis Showcase</text>
+  <text x="87" y="326" fill="#5C6866" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28">
+    Fine-tuning transformer models for biomedical named entity recognition
+  </text>
+  <text x="87" y="366" fill="#5C6866" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28">
+    with a local demo site and a confidence-aware human review layer.
+  </text>
+  <rect x="86" y="430" width="230" height="68" rx="24" fill="#0F6C67"/>
+  <text x="116" y="472" fill="#FFFFFF" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">Top saved F1</text>
+  <text x="236" y="472" fill="#C9F2EC" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">0.7831</text>
+  <rect x="338" y="430" width="250" height="68" rx="24" fill="#702F3F"/>
+  <text x="368" y="472" fill="#FFFFFF" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">Primary live path</text>
+  <text x="570" y="472" fill="#F7DCE3" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">RoBERTa</text>
+  <rect x="610" y="430" width="318" height="68" rx="24" fill="#B5572D"/>
+  <text x="640" y="472" fill="#FFFFFF" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">Demo mode</text>
+  <text x="792" y="472" fill="#FFE7D6" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="28" font-weight="700">Human-in-the-loop</text>
+  <rect x="1010" y="134" width="430" height="336" rx="28" fill="#1C2423"/>
+  <rect x="1042" y="166" width="366" height="52" rx="18" fill="#0F6C67"/>
+  <text x="1070" y="199" fill="#FFFFFF" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24" font-weight="700">Repository contents</text>
+  <text x="1062" y="260" fill="#F4EFE3" font-family="Consolas, Menlo, monospace" font-size="24">artifacts/   thesis PDF + slides</text>
+  <text x="1062" y="304" fill="#F4EFE3" font-family="Consolas, Menlo, monospace" font-size="24">notebooks/   experiments + viva demo</text>
+  <text x="1062" y="348" fill="#F4EFE3" font-family="Consolas, Menlo, monospace" font-size="24">results/     extracted model metrics</text>
+  <text x="1062" y="392" fill="#F4EFE3" font-family="Consolas, Menlo, monospace" font-size="24">demo/        local website + scripts</text>
+  <rect x="1102" y="446" width="246" height="44" rx="22" fill="#FFF5EF"/>
+  <text x="1132" y="474" fill="#B5572D" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="22" font-weight="700">safe human-AI collaboration</text>
+</svg>
